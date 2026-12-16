@@ -1,42 +1,92 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="ja">
   <head>
-    <meta charset='utf-8' />
-    <meta http-equiv="X-UA-Compatible" content="chrome=1" />
-    <meta name="description" content="Teruss.github.io : " />
-
-    <link rel="stylesheet" type="text/css" media="screen" href="../stylesheets/stylesheet.css">
-
-    <title>プライバシーポリシー</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="六路盤（6x6 Go）のプライバシーポリシー。端末内に保存する情報、問題パックの購入、診断情報、データの削除について説明します。">
+    <title>六路盤 プライバシーポリシー</title>
+    <link rel="stylesheet" href="privacy.css">
+    <link rel="alternate" hreflang="ja" href="policy.html">
+    <link rel="alternate" hreflang="en" href="policy-en.html">
   </head>
-
   <body>
+    <a class="skip-link" href="#main-content">本文へ移動</a>
+    <div class="page">
+      <header class="site-header">
+        <p class="brand">六路盤</p>
+        <nav class="language-nav" aria-label="言語 / Language">
+          <a href="policy.html" lang="ja" hreflang="ja" aria-current="page">日本語</a>
+          <a href="policy-en.html" lang="en" hreflang="en">English</a>
+        </nav>
+      </header>
 
-    <!-- HEADER -->
-    <div id="header_wrap" class="outer">
-        <header class="inner">
-          <h1 id="project_title">六路盤のプライバシーポリシー</h1>
-          <h2 id="project_tagline"></h2>
+      <main id="main-content" tabindex="-1">
+        <header class="policy-header">
+          <h1>プライバシーポリシー</h1>
+          <p class="effective-date"><strong>適用開始日：</strong><time datetime="2026-12-16">2026年12月16日</time>（日本時間）</p>
+          <p>このポリシーは、Android アプリ「六路盤」（英語名「6x6 Go」、パッケージ名 <code>jp.tsasaki.rokuro</code>）のバージョン 3.1.0 以降を対象とします。</p>
         </header>
-    </div>
 
-    <!-- MAIN CONTENT -->
-    <div id="main_content_wrap" class="outer">
-      <section id="main_content" class="inner">
-        <h3>広告IDの利用</h3>
-        <p>六路盤では広告を表示する際に固有のIDを利用しています。</p>
-        <p>この情報から個人を特定することはありません。</p>
+        <nav class="contents" aria-label="このページの内容">
+          <p><strong>このページの内容</strong></p>
+          <ol>
+            <li><a href="#overview">基本方針</a></li>
+            <li><a href="#on-device">端末内に保存される情報</a></li>
+            <li><a href="#ads">広告</a></li>
+            <li><a href="#billing">問題パックの購入（Google Play Billing）</a></li>
+            <li><a href="#diagnostics">Google に送られる診断情報</a></li>
+            <li><a href="#network">通信と第三者への提供</a></li>
+            <li><a href="#deletion">データの削除</a></li>
+            <li><a href="#contact">お問い合わせ</a></li>
+          </ol>
+        </nav>
 
-        <h3>ネットワークアクセス</h3>
-        <p>広告を表示するために使用しています。</p>
-      </section>
-    </div>
+        <section aria-labelledby="overview">
+          <h2 id="overview">1. 基本方針</h2>
+          <p>六路盤（以下「本アプリ」）は、6路の碁盤で AI と対局したり、詰碁などの問題を解いたりするアプリです。本アプリは、名前、メールアドレス、位置情報、連絡先などの個人情報を集めません。アカウントの作成やログインもありません。対局や問題の内容を開発者のサーバーへ送ることもありません。</p>
+        </section>
 
-    <!-- FOOTER  -->
-    <div id="footer_wrap" class="outer">
-      <footer class="inner">
-      </footer>
+        <section aria-labelledby="on-device">
+          <h2 id="on-device">2. 端末内に保存される情報</h2>
+          <p>対局の設定、棋譜（SGF ファイル）、解いた問題の記録、購入した問題パックの記録（オフラインでも開けるようにするためのもの）は、利用者の端末内のアプリ専用の保存領域にだけ保存されます。開発者がこれらを外部から見たり取得したりすることはありません。本アプリは Android の自動バックアップの対象にしていないため、これらの情報が Google アカウントへバックアップされることもありません。</p>
+        </section>
+
+        <section aria-labelledby="ads">
+          <h2 id="ads">3. 広告</h2>
+          <p>本アプリは広告を表示せず、広告 ID も使いません。第三者の広告 SDK、行動追跡ツール、アクセス解析 SDK も組み込んでいません。</p>
+        </section>
+
+        <section aria-labelledby="billing">
+          <h2 id="billing">4. 問題パックの購入（Google Play Billing）</h2>
+          <p>有料の問題パックの購入と購入の復元には、Google の公式ライブラリ（Google Play Billing Library）を使います。支払いの情報（クレジットカード番号など）は Google Play が扱い、本アプリと開発者は受け取りません。購入状態の確認と復元のため、商品 ID や購入トークンなどの取引情報が Google Play との間でやりとりされます。購入の記録そのものは Google Play が保管します。</p>
+        </section>
+
+        <section aria-labelledby="diagnostics">
+          <h2 id="diagnostics">5. Google に送られる診断情報</h2>
+          <p>Google Play Billing Library は、ライブラリ自体の動作を分析・改善するため、動作の診断情報を Google に送ることがあります。この送信は暗号化された通信で行われます。この情報は利用者の個人を特定するためのものではなく、開発者が受け取ったり第三者に共有したりすることはありません。Google はこの情報を <a href="https://policies.google.com/privacy">Google のプライバシーポリシー</a>にしたがって扱います。</p>
+        </section>
+
+        <section aria-labelledby="network">
+          <h2 id="network">6. 通信と第三者への提供</h2>
+          <p>本アプリがインターネットにつながるのは、問題パックの購入・復元のために Google Play とやりとりするとき、および上記の診断情報が送られるときだけです。対局と問題を解く機能はオフラインで動きます。開発者が利用者のデータを第三者に販売・共有することはありません。</p>
+        </section>
+
+        <section aria-labelledby="deletion">
+          <h2 id="deletion">7. データの削除</h2>
+          <p>端末内に保存された設定、棋譜、問題の記録は、Android の「アプリ情報」からストレージを消去するか、本アプリをアンインストールすると削除できます。購入した問題パックは Google Play に記録が残るため、再インストール後に「購入を復元」で再び開けます。開発者は利用者のデータを保管していないため、開発者の側で削除する情報はありません。</p>
+        </section>
+
+        <section class="contact" aria-labelledby="contact">
+          <h2 id="contact">8. お問い合わせ</h2>
+          <p>本ポリシーに関するお問い合わせは <a href="mailto:teruyoshi.sasaki@gmail.com">teruyoshi.sasaki@gmail.com</a> までご連絡ください。</p>
+        </section>
+
+        <section aria-labelledby="this-page">
+          <h2 id="this-page">このウェブページについて</h2>
+          <p>このページは GitHub Pages で公開しています。GitHub の<a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" hreflang="en">GitHub Pages に関する説明（英語）</a>によると、訪問者の IP アドレスはセキュリティ目的で記録・保存されます。この取り扱いはアプリ内の情報処理とは別です。このページには、アクセス解析、外部配信フォント、第三者のスクリプトを追加していません。</p>
+          <p>アプリの機能や情報の取り扱いが変わる場合は、このページを更新し、適用開始日を改めます。</p>
+        </section>
+      </main>
     </div>
   </body>
 </html>
