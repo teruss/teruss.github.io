@@ -1,2 +1,2 @@
-teruss.github.com
-=================
+teruss.github.io
+================

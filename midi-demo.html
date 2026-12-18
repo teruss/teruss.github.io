@@ -2,6 +2,7 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>KossoRhythm MIDI Test</title>
   <style>
     body { font-family: sans-serif; padding: 2rem; }
@@ -30,6 +31,9 @@
           log(`接続済みデバイス: ${input.name}`);
           input.onmidimessage = (message) => {
             const [status, note, velocity] = message.data;
+            // Show note on/off only; skip clock, active sensing and other messages.
+            const type = status & 0xf0;
+            if (type !== 0x80 && type !== 0x90) return;
             log(`ノート番号: ${note}、ベロシティ: ${velocity}`);
           };
         }
