@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Lean Quest のプライバシーポリシー。端末内に保存する情報、アプリ内課金、データの削除について説明します。">
+    <meta name="description" content="Lean Quest のプライバシーポリシー。端末内に保存する情報、月額プランと購入、データの削除について説明します。">
     <title>Lean Quest プライバシーポリシー</title>
     <link rel="stylesheet" href="../../site.css">
     <link rel="alternate" hreflang="ja" href="./">
@@ -23,8 +23,8 @@
       <main id="main-content" tabindex="-1">
         <header class="policy-header">
           <h1>プライバシーポリシー</h1>
-          <p class="effective-date"><strong>適用開始日：</strong><time datetime="2026-12-02">2026年12月2日</time>（日本時間）</p>
-          <p>このポリシーは、Android アプリ「Lean Quest」（パッケージ名 <code>com.teruss.leanquest</code>）を対象とします。アプリ内の「設定」→「プライバシーポリシー」で表示される内容と同じです。</p>
+          <p class="effective-date"><strong>適用開始日：</strong><time datetime="2026-12-23">2026年12月23日</time>（日本時間）</p>
+          <p>このポリシーは、Android アプリ「Lean Quest」（パッケージ名 <code>com.teruss.leanquest</code>）を対象とします。バージョン 1.2.0 以降では、アプリ内の「設定」→「プライバシーポリシー」でも同じ内容を表示します。</p>
         </header>
 
         <nav class="contents" aria-label="このページの内容">
@@ -47,7 +47,7 @@
 
         <section aria-labelledby="on-device">
           <h2 id="on-device">2. 端末内に保存される情報</h2>
-          <p>クリア済みステージ、連続学習日数（ストリーク）、実績バッジの解除記録、効果音・触覚設定、および購入済みワールドパックのオフラインキャッシュは、Android の SharedPreferences を用いて利用者の端末内のみに保存されます。開発者がこれらの内容を外部から閲覧・取得することはありません。なお、利用者が Android の自動バックアップ機能を有効にしている場合、OS の仕組みにより学習進捗（購入キャッシュを除く）が Google アカウントへバックアップされることがあります。</p>
+          <p>クリア済みステージ、連続学習日数（ストリーク）、実績バッジの解除記録、効果音・触覚設定、および月額プランの登録状態と購入済みワールドの記録（オフラインでも遊べるようにするためのもの）は、Android の SharedPreferences を用いて利用者の端末内のみに保存されます。開発者がこれらの内容を外部から閲覧・取得することはありません。なお、利用者が Android の自動バックアップ機能を有効にしている場合、OS の仕組みにより学習進捗（登録と購入の記録を除く）が Google アカウントへバックアップされることがあります。</p>
         </section>
 
         <section aria-labelledby="ads">
@@ -57,17 +57,17 @@
 
         <section aria-labelledby="billing">
           <h2 id="billing">4. アプリ内課金（Google Play Billing）</h2>
-          <p>有料ワールドパックの購入および購入復元には公式の Google Play Billing Library を使用します。決済情報（クレジットカード番号等）は Google Play によって処理され、本アプリおよび開発者が支払い情報を受け取ることはありません。購入状態の確認と復元のため、Google Play との間で商品 ID や購入トークン等の取引情報がやり取りされます。</p>
+          <p>月額プラン（自動更新の定期購入）の登録と、登録状態や購入済みワールドの確認・復元には、公式の Google Play Billing Library を使用します。以前のバージョンで販売していたワールドパック（買い切り）を購入した方は、そのワールドを引き続き遊べます。決済情報（クレジットカード番号等）は Google Play によって処理され、本アプリおよび開発者が支払い情報を受け取ることはありません。登録状態と購入状態の確認・復元のため、Google Play との間で商品 ID や購入トークン等の取引情報がやり取りされます。月額プランは、解約するまで毎月自動で更新されます。解約や支払い方法の変更は、Google Play の「定期購入」でいつでもできます。本アプリの「解約・確認」ボタンからも、このページを開けます。</p>
         </section>
 
         <section aria-labelledby="network">
           <h2 id="network">5. 第三者提供・通信について</h2>
-          <p>Google Play Billing による購入・復元通信を除き、本アプリのパズル機能および定理図鑑はオフラインで動作し、外部サーバーと通信しません。開発者が利用者データを第三者へ販売・共有することはありません。</p>
+          <p>Google Play Billing による登録・購入の手続きと確認・復元の通信を除き、本アプリのパズル機能および定理図鑑はオフラインで動作し、外部サーバーと通信しません。開発者が利用者データを第三者へ販売・共有することはありません。</p>
         </section>
 
         <section aria-labelledby="deletion">
           <h2 id="deletion">6. データの削除</h2>
-          <p>端末内に保存された学習進捗や設定は、Android の「アプリ情報」からストレージを消去するか、本アプリをアンインストールすることで完全に削除できます。</p>
+          <p>端末内に保存された学習進捗や設定は、Android の「アプリ情報」からストレージを消去するか、本アプリをアンインストールすることで完全に削除できます。この操作では月額プランは解約されません。解約は Google Play の「定期購入」で行ってください。</p>
         </section>
 
         <section class="contact" aria-labelledby="contact">
