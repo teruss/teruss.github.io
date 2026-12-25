@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="将棋盤のプライバシーポリシー。端末内に保存する情報、Android のバックアップ、データの削除について説明します。">
+    <meta name="description" content="将棋盤のプライバシーポリシー。端末内に保存する情報、Android のバックアップ、詰将棋の購入、データの削除について説明します。">
     <title>将棋盤 プライバシーポリシー</title>
     <link rel="stylesheet" href="../../site.css">
     <link rel="alternate" hreflang="ja" href="./">
@@ -23,8 +23,8 @@
       <main id="main-content" tabindex="-1">
         <header class="policy-header">
           <h1>プライバシーポリシー</h1>
-          <p class="effective-date"><strong>適用開始日：</strong><time datetime="2026-12-17">2026年12月17日</time>（日本時間）</p>
-          <p>このポリシーは、Android アプリ「将棋盤」（パッケージ名 <code>jp.t.sasaki.shogi</code>）を対象とします。</p>
+          <p class="effective-date"><strong>適用開始日：</strong><time datetime="2026-12-25">2026年12月25日</time>（日本時間）</p>
+          <p>このポリシーは、Android アプリ「将棋盤」（パッケージ名 <code>jp.t.sasaki.shogi</code>）を対象とします。詰将棋とその購入についての説明は、バージョン 2.2.0 以降のものです。</p>
         </header>
 
         <nav class="contents" aria-label="このページの内容">
@@ -34,6 +34,7 @@
             <li><a href="#on-device">端末内に保存される情報</a></li>
             <li><a href="#backup">Android のバックアップ</a></li>
             <li><a href="#ads">広告および解析 SDK</a></li>
+            <li><a href="#billing">詰将棋の購入（Google Play）</a></li>
             <li><a href="#network">通信と第三者提供</a></li>
             <li><a href="#deletion">データの削除</a></li>
             <li><a href="#this-page">このウェブページについて</a></li>
@@ -49,12 +50,12 @@
 
         <section aria-labelledby="on-device">
           <h2 id="on-device">2. 端末内に保存される情報</h2>
-          <p>保存した棋譜、対局途中の自動保存、アプリの設定は、利用者の端末内のアプリ専用の保存領域に保存されます。開発者がこれらを外部から見たり取得したりすることはありません。</p>
+          <p>保存した棋譜、対局途中の自動保存、アプリの設定、詰将棋で解いた問題の記録、有料の問題を購入済みかどうかの確認結果（つながらないときにも遊べるようにするためのもの）は、利用者の端末内のアプリ専用の保存領域に保存されます。開発者がこれらを外部から見たり取得したりすることはありません。</p>
         </section>
 
         <section aria-labelledby="backup">
           <h2 id="backup">3. Android のバックアップ</h2>
-          <p>本アプリは Android の自動バックアップに対応しています。利用者が端末のバックアップ（Google によるバックアップ）を有効にしている場合、Android の仕組みにより、棋譜、自動保存、設定が利用者自身の Google アカウントへバックアップされ、再インストール時や機種変更時に復元されることがあります。このバックアップは Android と Google が行うもので、開発者がその内容を受け取ったり見たりすることはありません。バックアップの取り扱いは <a href="https://policies.google.com/privacy">Google のプライバシーポリシー</a>にしたがいます。</p>
+          <p>本アプリは Android の自動バックアップに対応しています。利用者が端末のバックアップ（Google によるバックアップ）を有効にしている場合、Android の仕組みにより、棋譜、自動保存、設定、詰将棋の記録、購入の確認結果が利用者自身の Google アカウントへバックアップされ、再インストール時や機種変更時に復元されることがあります。このバックアップは Android と Google が行うもので、開発者がその内容を受け取ったり見たりすることはありません。バックアップの取り扱いは <a href="https://policies.google.com/privacy">Google のプライバシーポリシー</a>にしたがいます。</p>
         </section>
 
         <section aria-labelledby="ads">
@@ -62,29 +63,35 @@
           <p>本アプリには広告を表示する機能がなく、広告 ID も使いません。第三者の広告 SDK、行動追跡ツール、クラッシュ解析やアクセス解析の SDK も組み込んでいません。</p>
         </section>
 
+        <section aria-labelledby="billing">
+          <h2 id="billing">5. 詰将棋の購入（Google Play）</h2>
+          <p>詰将棋の有料の問題は、月額プラン（自動更新の定期購入）で販売します。登録と、登録状態の確認・復元には、Google Play Billing Library を使用します。このため、Google Play との間で商品 ID や購入トークンなどの取引情報がやり取りされます。お支払いは Google Play が処理し、本アプリと開発者がクレジットカード番号などの支払い情報を受け取ることはありません。Google による情報の取り扱いは <a href="https://policies.google.com/privacy">Google のプライバシーポリシー</a>にしたがいます。</p>
+          <p>月額プランは、解約するまで毎月自動で更新されます。解約や支払い方法の変更は、Google Play の「定期購入」でいつでもできます。</p>
+        </section>
+
         <section aria-labelledby="network">
-          <h2 id="network">5. 通信と第三者提供</h2>
-          <p>本アプリはインターネットへの接続権限（<code>INTERNET</code>）を使っておらず、アプリ自身が外部のサーバーと通信することはありません。開発者が利用者のデータを第三者に販売・共有することはありません。</p>
+          <h2 id="network">6. 通信と第三者提供</h2>
+          <p>バージョン 2.1.0 以前の本アプリは、インターネットへの接続権限（<code>INTERNET</code>）を使っておらず、アプリ自身が外部のサーバーと通信することはありません。バージョン 2.2.0 以降には、Google Play の課金の仕組みのために、インターネットへの接続権限（<code>INTERNET</code>）とネットワークの状態を確認する権限（<code>ACCESS_NETWORK_STATE</code>）が含まれます。購入の手続きと確認・復元のための通信を除き、対局と詰将棋はオフラインで動作します。開発者が利用者のデータを第三者に販売・共有することはありません。</p>
         </section>
 
         <section aria-labelledby="deletion">
-          <h2 id="deletion">6. データの削除</h2>
-          <p>端末内の棋譜、自動保存、設定は、Android の「アプリ情報」からストレージを消去するか、本アプリをアンインストールすると削除できます。</p>
+          <h2 id="deletion">7. データの削除</h2>
+          <p>端末内の棋譜、自動保存、設定、詰将棋の記録、購入の確認結果は、Android の「アプリ情報」からストレージを消去するか、本アプリをアンインストールすると削除できます。この操作では月額プランは解約されません。解約は Google Play の「定期購入」で行ってください。</p>
           <p>Google アカウントへのバックアップは、利用者の Google アカウント側で管理されます。端末のバックアップ設定をオフにしたり、Google アカウントのバックアップ管理（Google ドライブの「バックアップ」など）から端末のバックアップを削除したりできます。開発者は利用者のデータを保管していないため、開発者の側で削除する情報はありません。</p>
         </section>
 
         <section aria-labelledby="this-page">
-          <h2 id="this-page">7. このウェブページについて</h2>
+          <h2 id="this-page">8. このウェブページについて</h2>
           <p>このページは GitHub Pages で公開しています。GitHub の<a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" hreflang="en">GitHub Pages に関する説明（英語）</a>によると、訪問者の IP アドレスはセキュリティ目的で記録・保存されます。この取り扱いはアプリ内の情報処理とは別です。このページには、アクセス解析、外部配信フォント、第三者のスクリプトを追加していません。</p>
         </section>
 
         <section aria-labelledby="changes">
-          <h2 id="changes">8. ポリシーの変更</h2>
+          <h2 id="changes">9. ポリシーの変更</h2>
           <p>このポリシーは、現在のアプリの動作を説明するものです。機能や情報の取り扱いに変更がある場合、このページを更新し、適用開始日を改めます。</p>
         </section>
 
         <section class="contact" aria-labelledby="contact">
-          <h2 id="contact">9. 提供者・お問い合わせ</h2>
+          <h2 id="contact">10. 提供者・お問い合わせ</h2>
           <p>プライバシーに関するご質問は、以下の連絡先へお寄せください。</p>
           <address>
             <p><strong>提供者：</strong>Utasetech</p>
