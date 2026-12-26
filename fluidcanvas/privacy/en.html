@@ -50,7 +50,7 @@
           <h2 id="on-device">2. Information handled on your device</h2>
           <p>Drawing and simulation, device tilt, collision audio and optional vibration are processed on your device.</p>
           <p>The current app does not provide accounts, advertising or analytics. There is no developer-operated service that sends drawings or sensor input off the device.</p>
-          <p>Preferences, the record that you dismissed the welcome hint, and the canvas you were drawing are stored in app-private storage. Unless you turn off "Reopen the last canvas at launch", the canvas and its material are saved shortly after each change and when you leave or close the app, and reopened at the next launch. Canvases you save to the gallery, with their names and thumbnail images, are also stored there. While the play-time limit is on, the time played, the length of the current break and the time they were last recorded are stored there too. None of these are sent off the device or included in Android backups.</p>
+          <p>Preferences, the record that you dismissed the welcome hint, and the canvas you were drawing are stored in app-private storage. Unless you turn off "Reopen the last canvas at launch", the canvas and its material are saved shortly after each change and when you leave or close the app, and reopened at the next launch. Canvases you save to the gallery, with their names and thumbnail images, are also stored there. While the play-time limit is on, the time played, the length of the current break and the time they were last recorded are stored there too. Whether FluidCanvas Plus is on, as Google Play last reported it, is stored there as well. None of these are sent off the device or included in Android backups.</p>
         </section>
 
         <section aria-labelledby="save">
@@ -71,6 +71,7 @@
           <ul>
             <li><strong>Preferences:</strong> Settings persist until you change them or remove the app's local data. Restoring settings defaults intentionally preserves the record that you dismissed the welcome hint and the play-time limit.</li>
             <li><strong>Play-time record:</strong> Kept only while the play-time limit is on, and replaced as you play and rest. Turning the limit off clears it.</li>
+            <li><strong>FluidCanvas Plus:</strong> The record of whether Plus is on is replaced each time the app asks Google Play, and kept until you remove the app's local data. Google Play keeps the purchases themselves.</li>
             <li><strong>Saved canvas:</strong> The last canvas is kept until the next save replaces it, you turn off "Reopen the last canvas at launch", or you remove the app's local data.</li>
             <li><strong>Gallery:</strong> Canvases saved to the gallery are kept until you delete or overwrite them, or remove the app's local data. A saved file that cannot be read is set aside on the device rather than deleted.</li>
             <li><strong>Sharing cache:</strong> Shared cached PNGs older than 24 hours are pruned the next time you share. This is not a scheduled deletion at the 24-hour mark. Android may clear the cache earlier.</li>
@@ -82,12 +83,14 @@
         <section aria-labelledby="permissions">
           <h2 id="permissions">6. Permissions</h2>
           <p>Optional haptics use Android's vibration permission.</p>
+          <p>Purchases of FluidCanvas Plus use the Google Play billing permission and two network permissions (Internet access and network state). The Google Play Billing Library in the app uses them to talk to Google Play. The app does not use them to send your drawings or settings.</p>
           <p>Drawing does not need access to your location, contacts, camera, microphone, or your whole photo library or storage. Saving and sharing PNGs use the Android file-selection and sharing mechanisms described above.</p>
         </section>
 
         <section aria-labelledby="services">
           <h2 id="services">7. Other services and this website</h2>
           <p>Data handling by Android, Google Play, your selected document provider and recipient apps is separate from the app's local processing described here. Please also review those services' privacy policies.</p>
+          <p>FluidCanvas Plus is an optional purchase, either once or as a monthly plan. Google Play handles the purchase and the payment, and the app does not receive your payment method. To show the prices, start a purchase and confirm what has been bought, the Google Play Billing Library in the app talks to Google Play. From Google Play the app learns only the prices and whether Plus has been bought. Google handles the information in that exchange under its own privacy policy.</p>
           <p>Hosting this policy page on GitHub Pages is separate from the app. According to <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" hreflang="en">GitHub's GitHub Pages documentation</a>, visitors' IP addresses are logged and stored for security purposes. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" hreflang="en">GitHub Privacy Statement</a> for details. This hosting-related processing is separate from the app's data processing.</p>
           <p>This page does not include analytics, remotely loaded fonts or third-party scripts.</p>
         </section>
