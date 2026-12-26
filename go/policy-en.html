@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Privacy policy for 6x6 Go (六路盤): data stored on your device, problem set purchases and the monthly plan, diagnostic data, and data deletion.">
+    <meta name="description" content="Privacy policy for 6x6 Go (六路盤): data stored on your device, network use, purchases in earlier versions, and data deletion.">
     <title>6x6 Go Privacy Policy</title>
     <link rel="stylesheet" href="../site.css">
     <link rel="alternate" hreflang="ja" href="policy.html">
@@ -23,7 +23,7 @@
       <main id="main-content" tabindex="-1">
         <header class="policy-header">
           <h1>Privacy Policy</h1>
-          <p class="effective-date"><strong>Effective date:</strong> <time datetime="2026-12-23">December 23, 2026</time> (Japan Standard Time).</p>
+          <p class="effective-date"><strong>Effective date:</strong> <time datetime="2026-12-26">December 26, 2026</time> (Japan Standard Time).</p>
           <p>This policy covers the Android app "6x6 Go" (Japanese name 六路盤, package name <code>jp.tsasaki.rokuro</code>), version 3.1.0 and later.</p>
         </header>
 
@@ -33,9 +33,8 @@
             <li><a href="#overview">Overview</a></li>
             <li><a href="#on-device">Data stored on your device</a></li>
             <li><a href="#ads">Ads</a></li>
-            <li><a href="#billing">Problem sets and the monthly plan (Google Play Billing)</a></li>
-            <li><a href="#diagnostics">Diagnostic data sent to Google</a></li>
             <li><a href="#network">Network use and third parties</a></li>
+            <li><a href="#billing">Purchases in versions up to 3.3.0 (Google Play Billing)</a></li>
             <li><a href="#deletion">Deleting your data</a></li>
             <li><a href="#contact">Contact</a></li>
           </ol>
@@ -43,12 +42,13 @@
 
         <section aria-labelledby="overview">
           <h2 id="overview">1. Overview</h2>
-          <p>6x6 Go ("the app") lets you play Go against an AI on a 6x6 board and solve life-and-death and other problems. The app does not collect personal information such as your name, email address, location or contacts. There is no account and no sign-in. Your games and problems are never sent to the developer's servers.</p>
+          <p>6x6 Go ("the app") lets you play Go against an AI on a 6x6 board and solve life-and-death and other problems. From version 3.4.0 every feature is free, and there is nothing to buy or subscribe to in the app. The app does not collect personal information such as your name, email address, location or contacts. There is no account and no sign-in. Your games and problems are never sent to the developer's servers.</p>
         </section>
 
         <section aria-labelledby="on-device">
           <h2 id="on-device">2. Data stored on your device</h2>
-          <p>Game settings, game records (SGF files), the record of solved problems, the record of purchased problem sets, and the status of the monthly plan (until when it is open and whether an earlier plan has ended; kept so the sets open offline) are stored only in the app's private storage on your device. The developer cannot view or retrieve them. The app is excluded from Android Auto Backup, so this data is not backed up to your Google account.</p>
+          <p>Game settings, game records (SGF files), the autosave of a game in progress, and the record of solved problems are stored only in the app's private storage on your device. The developer cannot view or retrieve them. The app is excluded from Android Auto Backup, so this data is not backed up to your Google account.</p>
+          <p>Versions 3.1.0 to 3.3.0 also stored a record of purchased problem sets and the status of the monthly plan on your device. From version 3.4.0 the app removes that record from your device when it starts.</p>
         </section>
 
         <section aria-labelledby="ads">
@@ -56,29 +56,24 @@
           <p>The app shows no ads and does not use the advertising ID. It contains no third-party advertising SDK, tracking tool or analytics SDK.</p>
         </section>
 
-        <section aria-labelledby="billing">
-          <h2 id="billing">4. Problem sets and the monthly plan (Google Play Billing)</h2>
-          <p>Paid problem sets are bought, the monthly plan (an auto-renewing subscription) is started, and purchases are restored through Google's official Google Play Billing Library. What is on sale depends on the app version; problem sets you already bought stay open in versions that sell the monthly plan. Payment details (such as card numbers) are handled by Google Play; the app and the developer never receive them. To check and restore purchases and the plan, transaction data such as product IDs and purchase tokens is exchanged with Google Play. The purchase and subscription records themselves are kept by Google Play.</p>
-          <p>The monthly plan renews every month until you cancel. You can cancel or change the payment method at any time under Subscriptions in Google Play. The app's "Manage" button opens that page too.</p>
-        </section>
-
-        <section aria-labelledby="diagnostics">
-          <h2 id="diagnostics">5. Diagnostic data sent to Google</h2>
-          <p>The Google Play Billing Library may send diagnostic data about its own operation to Google, to analyze and improve the library. This data is sent over an encrypted connection. It is not meant to identify you, and the developer neither receives it nor shares it with third parties. Google handles it under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
-        </section>
-
         <section aria-labelledby="network">
-          <h2 id="network">6. Network use and third parties</h2>
-          <p>The app goes online only to talk to Google Play when buying problem sets, starting the monthly plan, or checking and restoring purchases and the plan, and when the diagnostic data above is sent. Playing games and solving problems work offline. The developer does not sell or share user data with third parties.</p>
+          <h2 id="network">4. Network use and third parties</h2>
+          <p>From version 3.4.0 the app does not have the Internet permission (<code>INTERNET</code>) and does not communicate with any external server or with Google Play. Every feature works offline. The developer does not sell or share user data with third parties.</p>
+        </section>
+
+        <section aria-labelledby="billing">
+          <h2 id="billing">5. Purchases in versions up to 3.3.0 (Google Play Billing)</h2>
+          <p>Versions 3.1.0 to 3.3.0 sold paid problem sets and a monthly plan (an auto-renewing subscription) through Google's official Google Play Billing Library. While you use one of those versions, transaction data such as product IDs and purchase tokens is exchanged with Google Play to check purchases and the plan, and the library may send diagnostic data about its own operation to Google over an encrypted connection. Payment details (such as card numbers) are handled by Google Play; the app and the developer never receive them. Google handles the diagnostic data under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>; the developer does not receive it.</p>
+          <p>From version 3.4.0 the app no longer contains this library, and every problem set is open for free. The purchase and subscription records themselves stay with Google Play. If you are still subscribed to the monthly plan, updating or uninstalling the app does not cancel it; cancel it under Subscriptions in Google Play.</p>
         </section>
 
         <section aria-labelledby="deletion">
-          <h2 id="deletion">7. Deleting your data</h2>
-          <p>You can delete the settings, game records and problem records stored on your device by clearing the app's storage in Android's App info, or by uninstalling the app. Purchased problem sets and an active monthly plan stay on record with Google Play, so after reinstalling you can open them again with "Restore". Uninstalling the app or clearing its storage does not cancel the monthly plan; cancel it under Subscriptions in Google Play. The developer keeps no user data, so there is nothing to delete on the developer's side.</p>
+          <h2 id="deletion">6. Deleting your data</h2>
+          <p>You can delete the settings, game records and problem records stored on your device by clearing the app's storage in Android's App info, or by uninstalling the app. The developer keeps no user data, so there is nothing to delete on the developer's side.</p>
         </section>
 
         <section class="contact" aria-labelledby="contact">
-          <h2 id="contact">8. Contact</h2>
+          <h2 id="contact">7. Contact</h2>
           <p>For questions about this policy, please email <a href="mailto:teruyoshi.sasaki@gmail.com">teruyoshi.sasaki@gmail.com</a>.</p>
         </section>
 
